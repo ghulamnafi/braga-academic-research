@@ -1,0 +1,9 @@
+BRAGA Academic Research Assistant v2.0 | by Navie’
+
+1. Ekstrak ZIP paket lengkap ini.
+2. Buka 02_Mulai_Di_Sini/BRAGA_Quick_Start.pdf untuk instalasi bergambar.
+3. Unggah hanya 01_Skill/skill.zip melalui menu Skills jika tersedia. Jangan ekstrak skill.zip dan jangan unggah ZIP paket lengkap sebagai Skill.
+4. Baca NOTE_BRAGA untuk daftar fitur dan contoh perintah singkat.
+5. Gunakan buku panduan dan Prompt Library untuk instruksi lebih lengkap.
+
+Skill v2.0 asli dipertahankan tanpa perubahan; branding by Navie’ diterapkan pada dokumentasi. Rekomendasi prompt lanjutan belum diwajibkan dalam setiap respons. Ilustrasi instalasi adalah simulasi, bukan screenshot akun.
